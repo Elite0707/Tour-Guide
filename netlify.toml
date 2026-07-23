@@ -1,4 +1,4 @@
-[build]
+[build.environment]
   # These are intentionally public (NEXT_PUBLIC_*) — the Supabase anon key is
   # safe to expose and is protected by Row Level Security. Next.js inlines the
   # values into the bundle at build time, so we tell Netlify's secrets scanner
